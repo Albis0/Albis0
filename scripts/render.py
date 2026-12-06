@@ -115,9 +115,9 @@ def activity3d():
 def terminal():
     W, T, FS, CW, PX, PY, LH = 830, 22.0, 14, 8.4, 28, 70, 28
     P = "albis0@github"
-    lines = [("whoami", "17 y/o developer, Türkiye"),
+    lines = [("whoami", "18 y/o developer, Türkiye"),
              ("git stats", f'{S["total"]:,} commits in {S["repos"]} repos, since {S["first"]}'),
-             ("ls projects/", "ficsit-planner   yt2mp   glimpse   vavis"),
+             ("ls projects/", "ficsit-planner   yt2mp   godot-wingman"),
              ("cat stack.txt", "javascript  typescript  react  node  express  mongodb")]
     pct = lambda t: f"{t / T * 100:.3f}%"
     css = [f".t{{font:{FS}px {MONO}}}.ti{{font:500 12px {SANS}}}",

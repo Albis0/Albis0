@@ -5,7 +5,7 @@
 
 </div>
 
-17 y/o developer from Türkiye. I build full-stack web apps and desktop tools, and I like shipping things people can actually install and use.
+18 y/o developer from Türkiye. I build full-stack web apps and desktop tools, and I like shipping things people can actually install and use.
 
 <div align="center">
 
@@ -52,28 +52,16 @@ A desktop app that runs on your own machine: no shared server, no upload limits,
 
 ---
 
-### [Glimpse](https://github.com/Albis0/Glimpse) — Multi-API image search
+### [Godot Wingman](https://github.com/Godot-Wingman/godot-wingman) — Let your AI app use the Godot editor
 
-Search Unsplash, Pexels and Pixabay from one place.
+A local MCP server that lets Claude, Codex, Cursor, Gemini and other AI apps work in the Godot editor like a person.
 
-- Accounts, favorites and quality selection up to 4K
-- Infinite scroll with a masonry grid
+- Builds scenes, writes GDScript and C#, reads errors and fixes them
+- Runs and plays the game with real input
+- Works on Windows, macOS and Linux, local only, no telemetry
 
-**Stack:** React • Node.js • Express • MongoDB • JWT • Cloudinary
-**Live:** [glimpse-dun-seven.vercel.app](https://glimpse-dun-seven.vercel.app)
-
----
-
-### [Vavis](https://github.com/Albis0/Vavis) — Windows-native AI assistant
-
-A personal AI assistant for Windows in a single `.exe`, no install.
-
-- 14 model providers with fallbacks, plus local models
-- Voice, local memory and 73 tools that control apps by name
-- Automations, Telegram control and approval prompts for risky actions
-
-**Stack:** Rust • Tauri • React • TypeScript • Vite
-**Download:** [Latest release](https://github.com/Albis0/Vavis/releases/latest)
+**Stack:** TypeScript • Bun • MCP • Godot 4.5+
+**Website:** [godot-wingman.pages.dev](https://godot-wingman.pages.dev)
 
 ## Activity
 
