@@ -12,6 +12,8 @@ import collections, datetime as dt, json, os, subprocess, sys, tempfile, urllib.
 OWNER = os.environ.get("PROFILE_OWNER", "Albis0")
 EMAILS = {e.strip().lower() for e in os.environ.get(
     "PROFILE_EMAILS", "abdurrahman.aksakal09@gmail.com,abdurrahman.aksakal@gmail.com").split(",")}
+# public repos that live under an organization but are mine (cloned without the token)
+EXTRA = [r for r in os.environ.get("PROFILE_EXTRA_REPOS", "yt2mp/yt2mp,Godot-Wingman/godot-wingman").split(",") if r]
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "activity.json")
 
 
@@ -78,6 +80,17 @@ def main():
                 continue
             meta = {"id": r["full_name"], "name": r["name"], "public": not r["private"], "fork": r["fork"]}
             per_repo.append((meta, commit_rows(r["full_name"], token, tmp)))
+            print(f'{r["full_name"]}: {len(per_repo[-1][1])}', file=sys.stderr)
+        for full in EXTRA:
+            try:
+                r = api(f"https://api.github.com/repos/{full}", None)
+            except Exception as e:
+                print(f"{full}: skipped ({e})", file=sys.stderr)
+                continue
+            if r["private"] or r.get("size", 1) == 0:
+                continue
+            meta = {"id": r["full_name"], "name": r["name"], "public": True, "fork": r["fork"]}
+            per_repo.append((meta, commit_rows(r["full_name"], None, tmp)))
             print(f'{r["full_name"]}: {len(per_repo[-1][1])}', file=sys.stderr)
     data = aggregate(per_repo)
     new_total = sum(data["days"].values())

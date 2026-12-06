@@ -19,14 +19,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-v2-dark.svg">
-  <img src="assets/stack-v2-light.svg" alt="Tech stack: JavaScript, TypeScript, React, Node.js, Express, Socket.IO, discord.js, MongoDB, Git, Vite, Bun, Vercel, Render, Cloudflare, Railway, Google Cloud, Ubuntu" width="830">
+  <img src="assets/stack-v2-light.svg" alt="Tech stack: JavaScript, TypeScript, React, Node.js, Express, Socket.IO, discord.js, MongoDB, Git, Vite, Bun, Vercel, Render, Cloudflare, Railway, Google Cloud" width="830">
 </picture>
 
 </div>
 
 ## Projects
 
-### [FICSIT Planner](https://github.com/Albis0/ficsit_planner) — Satisfactory factory & power planner
+### <img src="assets/logos/ficsit-planner.png" height="26" align="top" alt=""> [FICSIT Planner](https://github.com/Albis0/ficsit_planner) — Satisfactory factory & power planner
 
 Tell it what you want per minute and it plans the whole factory: recipes, machine counts, clock speeds, belts and pipes.
 
@@ -39,7 +39,7 @@ Tell it what you want per minute and it plans the whole factory: recipes, machin
 
 ---
 
-### [yt2mp](https://github.com/Albis0/yt2mp) — Ad-free YouTube → MP3/MP4 downloader
+### <img src="assets/logos/yt2mp.png" height="26" align="top" alt=""> [yt2mp](https://github.com/yt2mp/yt2mp) — Ad-free YouTube → MP3/MP4 downloader
 
 A desktop app that runs on your own machine: no shared server, no upload limits, no ads.
 
@@ -48,11 +48,11 @@ A desktop app that runs on your own machine: no shared server, no upload limits,
 - Windows installer and Linux AppImage
 
 **Stack:** Tauri • React • TypeScript • yt-dlp • ffmpeg
-**Download:** [Latest release](https://github.com/Albis0/yt2mp/releases/latest)
+**Download:** [Latest release](https://github.com/yt2mp/yt2mp/releases/latest)
 
 ---
 
-### [Godot Wingman](https://github.com/Godot-Wingman/godot-wingman) — Let your AI app use the Godot editor
+### <img src="assets/logos/godot-wingman.png" height="26" align="top" alt=""> [Godot Wingman](https://github.com/Godot-Wingman/godot-wingman) — Let your AI app use the Godot editor
 
 A local MCP server that lets Claude, Codex, Cursor, Gemini and other AI apps work in the Godot editor like a person.
 
@@ -76,7 +76,6 @@ A local MCP server that lets Claude, Codex, Cursor, Gemini and other AI apps wor
 
 ## Get In Touch
 
-[![Email](https://img.shields.io/badge/Email-Send_a_mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdurrahman.aksakal09@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Albis0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Albis0)
+[![Email](https://img.shields.io/badge/abdurrahman.aksakal09%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdurrahman.aksakal09@gmail.com)
 
 ![](https://capsule-render.vercel.app/api?type=waving&color=0:3178C6,100:20232A&height=120&section=footer)
