@@ -5,7 +5,7 @@
 
 </div>
 
-18 y/o developer from Türkiye. I build full-stack web apps and desktop tools, and I like shipping things people can actually install and use.
+17 y/o developer from Türkiye. I build full-stack web apps and desktop tools, and I like shipping things people can actually install and use.
 
 <div align="center">
 
