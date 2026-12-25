@@ -61,7 +61,7 @@ A local MCP server that lets Claude, Codex, Cursor, Gemini and other AI apps wor
 - Works on Windows, macOS and Linux, local only, no telemetry
 
 **Stack:** TypeScript • Bun • MCP • Godot 4.5+
-**Website:** [godot-wingman.pages.dev](https://wingman.albis.dev)
+**Website:** [wingman.albis.dev](https://wingman.albis.dev)
 
 ## Activity
 
